@@ -35,3 +35,17 @@ Lo primero que debes hacer antes de escribir cualquier otra cosa es asegurarte d
 
 ```bash
 loadkeys es
+
+# Paso 3: Preparar el particionado del disco
+
+El siguiente paso crucial es preparar el disco duro donde vamos a instalar el sistema. Para ello, necesitamos crear las divisiones (particiones) necesarias para que Arch Linux pueda organizarse.
+
+Para hacer esto, existen dos herramientas principales incluidas en el instalador:
+
+* **`fdisk`**: La herramienta clásica que funciona puramente a base de comandos y argumentos en la terminal.
+* **`cfdisk`**: Una alternativa que nos abre un entorno "semi-gráfico" (basado en menús de texto dentro de la terminal), lo cual hace que el proceso sea mucho más visual, intuitivo y seguro para no equivocarse.
+
+---
+
+> [!NOTE]
+> Para no hacer esta sección demasiado larga, **las guías detalladas paso a paso sobre cómo usar `cfdisk` o `fdisk` las encontrarás en una sección independiente de esta guía**. De momento, solo ten en cuenta que aquí es donde prepararíamos nuestro disco.
