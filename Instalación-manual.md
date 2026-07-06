@@ -36,6 +36,7 @@ Lo primero que debes hacer antes de escribir cualquier otra cosa es asegurarte d
 ```bash
 loadkeys es
 
+
 # Paso 3: Preparar el particionado del disco
 
 El siguiente paso crucial es preparar el disco duro donde vamos a instalar el sistema. Para ello, necesitamos crear las divisiones (particiones) necesarias para que Arch Linux pueda organizarse.
