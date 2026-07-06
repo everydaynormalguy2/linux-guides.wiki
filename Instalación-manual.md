@@ -34,7 +34,7 @@ Una vez que presionas **Enter** en el menú de arranque, el sistema cargará una
 Lo primero que debes hacer antes de escribir cualquier otra cosa es asegurarte de que tu teclado responda correctamente a los caracteres especiales (como los guiones, barras o la letra Ñ). Para ello, utilizaremos el comando `loadkeys`.
 
 ```bash
-loadkeys es
+loadkeys es´´
 
 
 # Paso 3: Preparar el particionado del disco
