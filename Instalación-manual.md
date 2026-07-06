@@ -25,3 +25,13 @@ Al encender la computadora con el USB de instalación de Arch Linux conectado, l
 > [!NOTE]
 > **¿Qué debes hacer aquí?**
 > Simplemente asegúrate de que la primera opción (**Arch Linux install medium**) esté resaltada (puedes moverte con las flechas de dirección del teclado `↑` `↓`) y presiona la tecla **Enter**.
+
+
+# Paso 2: Configurar el idioma del teclado
+
+Una vez que presionas **Enter** en el menú de arranque, el sistema cargará una gran cantidad de texto en pantalla hasta dejarte frente a una terminal de comandos en negro esperando tus órdenes. 
+
+Lo primero que debes hacer antes de escribir cualquier otra cosa es asegurarte de que tu teclado responda correctamente a los caracteres especiales (como los guiones, barras o la letra Ñ). Para ello, utilizaremos el comando `loadkeys`.
+
+```bash
+loadkeys es
